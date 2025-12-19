@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\gkaczo\\WSB\\ProgramowanieRozproszone\\2026\\WZ_ININ6(hybryda)_wszyscy\\zajecia3\\TicketClient\\TicketClient\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33DF3F10-8239-40D7-8A6F-47609965B249}|TicketClient\\TicketClient.csproj|d:\\gkaczo\\wsb\\programowanierozproszone\\2026\\wz_inin6(hybryda)_wszyscy\\zajecia3\\ticketclient\\ticketclient\\ticketclient\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DF3F10-8239-40D7-8A6F-47609965B249}|TicketClient\\TicketClient.csproj|solutionrelative:ticketclient\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DF3F10-8239-40D7-8A6F-47609965B249}|TicketClient\\TicketClient.csproj|d:\\gkaczo\\wsb\\programowanierozproszone\\2026\\wz_inin6(hybryda)_wszyscy\\zajecia3\\ticketclient\\ticketclient\\ticketclient\\components\\pages\\tickets.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33DF3F10-8239-40D7-8A6F-47609965B249}|TicketClient\\TicketClient.csproj|solutionrelative:ticketclient\\components\\pages\\tickets.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DF3F10-8239-40D7-8A6F-47609965B249}|TicketClient\\TicketClient.csproj|d:\\gkaczo\\wsb\\programowanierozproszone\\2026\\wz_inin6(hybryda)_wszyscy\\zajecia3\\ticketclient\\ticketclient\\ticketclient\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33DF3F10-8239-40D7-8A6F-47609965B249}|TicketClient\\TicketClient.csproj|solutionrelative:ticketclient\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DF3F10-8239-40D7-8A6F-47609965B249}|TicketClient\\TicketClient.csproj|d:\\gkaczo\\wsb\\programowanierozproszone\\2026\\wz_inin6(hybryda)_wszyscy\\zajecia3\\ticketclient\\ticketclient\\ticketclient\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{33DF3F10-8239-40D7-8A6F-47609965B249}|TicketClient\\TicketClient.csproj|solutionrelative:ticketclient\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "D:\\gkaczo\\WSB\\ProgramowanieRozproszone\\2026\\WZ_ININ6(hybryda)_wszyscy\\zajecia3\\TicketClient\\TicketClient\\TicketClient\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "TicketClient\\Services\\TicketService.cs",
+              "ToolTip": "D:\\gkaczo\\WSB\\ProgramowanieRozproszone\\2026\\WZ_ININ6(hybryda)_wszyscy\\zajecia3\\TicketClient\\TicketClient\\TicketClient\\Services\\TicketService.cs",
+              "RelativeToolTip": "TicketClient\\Services\\TicketService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T16:22:24.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "D:\\gkaczo\\WSB\\ProgramowanieRozproszone\\2026\\WZ_ININ6(hybryda)_wszyscy\\zajecia3\\TicketClient\\TicketClient\\TicketClient\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "TicketClient\\Components\\Pages\\Weather.razor",
+              "ToolTip": "D:\\gkaczo\\WSB\\ProgramowanieRozproszone\\2026\\WZ_ININ6(hybryda)_wszyscy\\zajecia3\\TicketClient\\TicketClient\\TicketClient\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "TicketClient\\Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T16:18:02.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "D:\\gkaczo\\WSB\\ProgramowanieRozproszone\\2026\\WZ_ININ6(hybryda)_wszyscy\\zajecia3\\TicketClient\\TicketClient\\TicketClient\\Components\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "TicketClient\\Components\\Pages\\Counter.razor",
+              "ToolTip": "D:\\gkaczo\\WSB\\ProgramowanieRozproszone\\2026\\WZ_ININ6(hybryda)_wszyscy\\zajecia3\\TicketClient\\TicketClient\\TicketClient\\Components\\Pages\\Counter.razor",
+              "RelativeToolTip": "TicketClient\\Components\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T16:12:00.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tickets.razor",
+              "DocumentMoniker": "D:\\gkaczo\\WSB\\ProgramowanieRozproszone\\2026\\WZ_ININ6(hybryda)_wszyscy\\zajecia3\\TicketClient\\TicketClient\\TicketClient\\Components\\Pages\\Tickets.razor",
+              "RelativeDocumentMoniker": "TicketClient\\Components\\Pages\\Tickets.razor",
+              "ToolTip": "D:\\gkaczo\\WSB\\ProgramowanieRozproszone\\2026\\WZ_ININ6(hybryda)_wszyscy\\zajecia3\\TicketClient\\TicketClient\\TicketClient\\Components\\Pages\\Tickets.razor",
+              "RelativeToolTip": "TicketClient\\Components\\Pages\\Tickets.razor",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAACQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T15:44:38.775Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

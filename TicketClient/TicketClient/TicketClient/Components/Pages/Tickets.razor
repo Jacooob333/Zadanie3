@@ -1,0 +1,81 @@
+﻿@page "/tickets"
+@using TicketClient.Models
+
+@inject TicketClient.Services.TicketService TicketService;
+
+@rendermode InteractiveServer
+
+
+
+<div class="card border-1 m-3">
+    <div class="card-header">
+        <h3>Tickets Service</h3>
+    </div>
+
+    <div class="card-body">
+        <button class="btn btn-primary" @onclick="InitializeTickets">Initialize Tickets</button>
+        <h3>@message</h3>
+
+        @if (tickets != null)
+        {
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Id</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var t in tickets)
+                    {
+                        <tr>
+                            <td>@t.Id</td>
+                            <td>@t.Status</td>
+                            <td>
+                                <button class="btn btn-success" 
+                                @onclick="()=>BuyTicket(t.Id)"
+                                disabled="@(t.Status !="Available")"
+                                >
+                                    Buy
+                                </button>
+                           </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+
+
+
+    </div>
+
+
+
+</div>
+
+
+
+@code {
+    List<Ticket>? tickets;
+    string message = "";
+
+    protected override async Task OnInitializedAsync()
+    {
+        tickets = await TicketService.GetTicketsAsync();
+    }
+
+    async Task BuyTicket(int id)
+    {
+        message = await TicketService.BuyTicketAsync(id);
+        tickets = await TicketService.GetTicketsAsync();
+    }
+
+    async Task InitializeTickets()
+    {
+        await TicketService.InitializeTicketsAsync(10);
+        tickets = await TicketService.GetTicketsAsync();
+        message = "Tickets initialized";
+    }
+
+}
